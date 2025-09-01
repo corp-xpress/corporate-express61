@@ -1,0 +1,2 @@
+import React from 'react';import {Link} from 'react-router-dom'
+export default function Home(){return <section className='hero text-white text-center py-24'><h1 className='text-3xl md:text-5xl font-bold'>Your Fast Track to Incorporation</h1><p className='mt-4 text-lg md:text-xl opacity-90'>LLC, C‑Corp, S‑Corp, DBA filings in all 50 states.</p><Link to='/intake' className='inline-block mt-8 bg-brand-teal text-brand-navy font-semibold px-6 py-3 rounded-xl'>Get Started</Link></section>}
